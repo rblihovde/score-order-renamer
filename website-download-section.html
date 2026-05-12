@@ -1,0 +1,151 @@
+<section class="sor-download" aria-labelledby="sor-download-title">
+  <style>
+    .sor-download {
+      --sor-bg: #0d1322;
+      --sor-panel: #111b31;
+      --sor-border: #26395f;
+      --sor-text: #e9f0ff;
+      --sor-muted: #a6b7d8;
+      --sor-accent: #79d2ff;
+      --sor-accent-2: #8cffcf;
+      color: var(--sor-text);
+      background: radial-gradient(120% 140% at 100% 0%, rgba(121, 210, 255, 0.14), transparent 55%), var(--sor-bg);
+      border: 1px solid var(--sor-border);
+      border-radius: 16px;
+      padding: 24px;
+      max-width: 760px;
+      margin: 24px auto;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.5;
+    }
+
+    .sor-download h2 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.15;
+      letter-spacing: 0.01em;
+    }
+
+    .sor-download p {
+      margin: 0 0 14px;
+      color: var(--sor-muted);
+    }
+
+    .sor-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 10px 0 16px;
+      padding: 0;
+      list-style: none;
+    }
+
+    .sor-badges li {
+      border: 1px solid #304875;
+      background: #15233f;
+      border-radius: 999px;
+      font-size: 12px;
+      color: #c7d7f6;
+      padding: 6px 10px;
+    }
+
+    .sor-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 14px 0 16px;
+    }
+
+    .sor-btn {
+      display: inline-block;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 14px;
+      color: #062130;
+      background: linear-gradient(120deg, var(--sor-accent), var(--sor-accent-2));
+      border: 1px solid rgba(255, 255, 255, 0.4);
+      border-radius: 10px;
+      padding: 10px 14px;
+    }
+
+    .sor-btn.secondary {
+      color: var(--sor-text);
+      background: #1a2a49;
+      border-color: #385688;
+    }
+
+    .sor-panel {
+      margin-top: 8px;
+      border: 1px solid var(--sor-border);
+      border-radius: 12px;
+      background: var(--sor-panel);
+      padding: 14px;
+    }
+
+    .sor-panel h3 {
+      margin: 0 0 8px;
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #cfe0ff;
+    }
+
+    .sor-panel ul {
+      margin: 0;
+      padding-left: 18px;
+      color: var(--sor-muted);
+      font-size: 14px;
+    }
+
+    .sor-footnote {
+      margin-top: 12px;
+      font-size: 13px;
+      color: #c2d1ec;
+    }
+
+    .sor-footnote a {
+      color: #b8ebff;
+    }
+
+    @media (max-width: 720px) {
+      .sor-download {
+        padding: 18px;
+        border-radius: 12px;
+      }
+
+      .sor-download h2 {
+        font-size: 23px;
+      }
+
+      .sor-btn {
+        width: 100%;
+        text-align: center;
+      }
+    }
+  </style>
+
+  <h2 id="sor-download-title">Download Score Order Renamer for Mac</h2>
+  <p>Simple desktop app for reordering and renaming score PDFs. Works fully offline on your Mac.</p>
+
+  <ul class="sor-badges" aria-label="Release info">
+    <li>Version 1.0.0</li>
+    <li>No account required</li>
+    <li>Runs offline</li>
+  </ul>
+
+  <div class="sor-actions">
+    <a class="sor-btn" href="/downloads/Score%20Order%20Renamer-1.0.0-arm64.dmg">Download for Apple Silicon (M1/M2/M3)</a>
+    <a class="sor-btn secondary" href="/downloads/Score%20Order%20Renamer-1.0.0.dmg">Download for Intel Mac</a>
+  </div>
+
+  <div class="sor-panel">
+    <h3>Permissions and privacy</h3>
+    <ul>
+      <li>Accesses only the folder you choose in the app.</li>
+      <li>Reads PDF filenames and renames files only after you click Rename files.</li>
+      <li>Does not use camera, microphone, contacts, location, or cloud upload.</li>
+    </ul>
+  </div>
+
+  <p class="sor-footnote"><strong>First launch on macOS:</strong> if you see a security warning, move the app to Applications, then right-click it and choose Open once. After that it launches normally. <a href="/downloads/SHA256SUMS.txt">Verify checksums</a>.</p>
+</section>

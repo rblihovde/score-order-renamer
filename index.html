@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self';">
+  <title>Score Order Renamer</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="titlebar"></div>
+
+  <div class="app">
+    <header class="header">
+      <div>
+        <h1>Score Order Renamer</h1>
+        <p class="subtitle" id="folder-label">No folder chosen</p>
+      </div>
+      <div class="header-actions">
+        <button id="choose-folder-btn" class="btn btn-primary">Choose folder</button>
+      </div>
+    </header>
+
+    <main class="main" id="empty-state">
+      <div class="empty">
+        <p class="empty-title">Choose a folder of PDFs to begin</p>
+        <p class="empty-sub">Drag rows to reorder. Add a letter suffix (like "a") for scene-change cues.</p>
+      </div>
+    </main>
+
+    <main class="main main-grid" id="workspace" style="display: none;">
+
+      <section class="panel files-panel">
+        <div class="panel-header">
+          <span class="panel-title">Score order</span>
+          <span class="panel-hint">Drag the handle to reorder</span>
+        </div>
+        <ul id="file-list" class="file-list"></ul>
+      </section>
+
+      <aside class="panel side-panel">
+        <div class="panel-header">
+          <span class="panel-title">Numbering options</span>
+        </div>
+
+        <div class="field">
+          <label>Padding</label>
+          <select id="padding">
+            <option value="2" selected>01, 02, 03</option>
+            <option value="3">001, 002, 003</option>
+            <option value="1">1, 2, 3</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label>Start at</label>
+          <input id="start" type="number" min="0" value="1">
+        </div>
+
+        <div class="field">
+          <label>Separator</label>
+          <select id="separator">
+            <option value="_" selected>Underscore _</option>
+            <option value=" - ">Space dash space</option>
+            <option value=" ">Space</option>
+            <option value="-">Hyphen</option>
+            <option value=".">Period</option>
+          </select>
+        </div>
+
+        <div class="preview-box">
+          <div class="preview-label">Preview</div>
+          <pre id="preview" class="preview-text"></pre>
+        </div>
+
+        <button id="rename-btn" class="btn btn-action">Rename files</button>
+
+        <div id="status" class="status"></div>
+
+        <div class="permissions-box">
+          <div class="permissions-title">Permissions and privacy</div>
+          <p class="permissions-copy">This app only accesses the folder you choose. It does not upload files or send your data anywhere.</p>
+          <ul class="permissions-list">
+            <li>Reads PDF filenames to build the list.</li>
+            <li>Renames files in the selected folder after you click Rename files.</li>
+            <li>Does not need microphone, camera, contacts, or location.</li>
+          </ul>
+        </div>
+      </aside>
+
+    </main>
+  </div>
+
+  <script src="renderer.js"></script>
+</body>
+</html>

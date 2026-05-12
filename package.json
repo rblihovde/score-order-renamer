@@ -1,0 +1,47 @@
+{
+  "name": "score-order-renamer",
+  "version": "1.0.0",
+  "description": "Rename PDFs in score order with custom numbering",
+  "main": "main.js",
+  "author": "Ryan",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "build": "PATH=./tools/bin:$PATH electron-builder --mac --x64 --arm64"
+  },
+  "devDependencies": {
+    "electron": "^31.0.0",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "com.ryan.scoreorderrenamer",
+    "productName": "Score Order Renamer",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "index.html",
+      "renderer.js",
+      "styles.css"
+    ],
+    "mac": {
+      "category": "public.app-category.productivity",
+      "target": [
+        {
+          "target": "dmg",
+          "arch": ["x64", "arm64"]
+        }
+      ],
+      "icon": "build/icon.icns"
+    },
+    "dmg": {
+      "title": "Score Order Renamer",
+      "contents": [
+        { "x": 130, "y": 220 },
+        { "x": 410, "y": 220, "type": "link", "path": "/Applications" }
+      ]
+    }
+  }
+}
